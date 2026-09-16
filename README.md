@@ -1,10 +1,10 @@
-# Business Brain
+# AI Gnostic, the Model-Agnostic Business Brain
 
 **A guided interview that turns what's in your head into files any AI assistant can actually use.**
 
-Your AI assistant starts every conversation knowing nothing about your business. It doesn't know what you sell, how you sound, or what you decided last month. So every chat begins with ten minutes of re-explaining.
+Your AI assistants start every conversation knowing nothing about your business. They keep forgetting what you sell, how you sound, or what you decided a few weeks ago. Its not just hallucination, its dementia. So every chat begins with ten minutes of re-explaining.
 
-This is a fix: eight short markdown files that get read before it answers, and a set of interview prompts that get them written. No software, no dependencies, no vendor. About 90 minutes of your time, once.
+This is a fix: eight short markdown files that get read before it answers, and a set of interview prompts that you walk through to get them written. No software, no dependencies, no vendor. Maybe an hour of your time, once, so *all* of the LLM models you use get and stay informed about you and your business. 
 
 ---
 
