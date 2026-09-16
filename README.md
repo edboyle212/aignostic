@@ -1,6 +1,6 @@
 # AI Gnostic, the Model-Agnostic Business Brain
 
-**A guided interview that turns what's in your head into files any AI assistant can actually use.**
+**A guided interview that turns what's in your head, your website, your pitch deck, your brochure, your research, (etc) into files any AI assistant can actually commit to memory to use and reuse.**
 
 Your AI assistants start every conversation knowing nothing about your business. They keep forgetting what you sell, how you sound, or what you decided a few weeks ago. Its not just hallucination, its dementia. So every chat begins with ten minutes of re-explaining.
 
