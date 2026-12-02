@@ -37,6 +37,12 @@ please say why in the description.
 - **Skipping writes `[UNKNOWN — still to decide]`.** A marked hole beats an
   invented answer.
 - **The voice file is built from real examples**, never from adjectives.
+  Harvest with quotes, contrast pairs, and a blind draft — see sittings
+  08–09 (solo) or 09–10 (shared).
+- **Sitting 00.5 prefill** tags sources and leaves holes as
+  `[UNKNOWN — still to decide]`; later sittings verify, not invent.
+- **Quality check after every sitting:** the human names two things wrong
+  before closing the chat (prompt text at the bottom of each file).
 - **No partial drafts mid-interview.** People switch from answering to
   editing and the quality collapses.
 - **File names are fixed.** The instructions and all five skills resolve

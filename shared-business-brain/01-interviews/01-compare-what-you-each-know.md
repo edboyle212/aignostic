@@ -53,3 +53,9 @@ seen the two side by side. This is usually the most surprising ten minutes
 of the whole kit.
 
 ---
+
+## After you save the file (quality check)
+
+Before you close the chat, read the finished file once. Name **two things it got wrong** — a fact that is off, a line that sounds like generic marketing, or something that should stay `[UNKNOWN]` but was filled in anyway. Fix what you can in the file itself. Carry the rest into the next sitting.
+
+Takes two minutes. This catches the nod-along problem.

@@ -14,6 +14,7 @@ This is a fix: eight short markdown files that get read before it answers, and a
 2. Read [`WHICH-VERSION.md`](WHICH-VERSION.md) — one person, or several?
 3. Open that folder's `00-START-HERE.md`.
 4. Start with sitting 00: attach nothing, paste the prompt, find out what your assistant already thinks it knows about you.
+5. If you have a website, deck, or brochure, do sitting **00.5** next — the assistant drafts the eight files from what you already wrote, and you **correct** instead of composing from nothing. See [`examples/fictional-tea-company/`](examples/fictional-tea-company/README.md) for a fictional finished set.
 
 There's nothing to install.
 
@@ -55,10 +56,12 @@ Two versions. They differ by **how many people work in the business**, not by wh
 
 ```
 ├── WHICH-VERSION.md            ← start here
+├── examples/
+│   └── fictional-tea-company/  ← fictional complete set (demo only)
 ├── solo-operator-brain/        ← you run it on your own
 └── shared-business-brain/      ← two or more of you
     ├── 00-START-HERE.md
-    ├── 01-interviews/          ← 10–11 prompts, one per sitting
+    ├── 01-interviews/          ← 11–12 prompts, one per sitting
     ├── 02-brain-files/         ← the 8 files, blank
     ├── 03-load-the-brain/      ← getting them in front of any assistant
     │   └── tools/              ← per-tool pages + a generic one
@@ -84,7 +87,15 @@ Two versions. They differ by **how many people work in the business**, not by wh
 
 **Interviews → files → loaded into whatever you use.**
 
-Each sitting is one file, one chat, ten to fifteen minutes. You attach the blank file, paste the prompt, answer questions. The assistant writes the finished file at the end. You save it and close the chat.
+Each sitting is one file, one chat, about ten to twenty minutes (voice sittings
+run a little longer). You attach the blank file — or a **prefilled** file after
+sitting 00.5 — paste the prompt, answer questions. The assistant writes the
+finished file at the end. You save it, do the two-minute **quality check** at
+the bottom of the prompt, and close the chat.
+
+**Prefill before cold compose.** Correcting a draft is easier than inventing
+facts in chat. Sitting 00.5 ingests material you already have and tags each
+line with a source; later sittings verify rather than start blank.
 
 Five checks then cover the jobs that recur — voice and fact-checking on customer-facing copy, escalation routing on customer replies, rule-checking on any proposed discount, and a monthly review that catches staleness and contradictions. How automatic they are depends on your tool; they're written as plain prose so they work either way.
 
@@ -100,7 +111,14 @@ These are the choices that make it work, and the ones to preserve if you fork it
 
 **Skipping is a first-class action.** Every question can be skipped, which writes `[UNKNOWN — still to decide]` into the file. A marked hole is honest and gets filled later; an invented answer becomes a fact the whole business works from.
 
-**Examples beat adjectives.** The voice file is built from five pieces of real writing, not from a description of tone. "Professional yet approachable" describes every business ever registered.
+**Examples beat adjectives.** The voice file is built from quoted real writing,
+not from a description of tone. Voice sittings **harvest** 10–15 pieces first,
+use **contrast pairs** and a **blind draft** test, and optionally a second
+person who reacts to specific lines — not adjectives.
+
+**Correcting beats composing.** Sitting 00.5 drafts brain files from existing
+material with per-line source tags. Gaps stay `[UNKNOWN]`. The rest of the
+kit is verification.
 
 **Sitting 00 harvests, but doesn't trust.** Your assistant may hold months of accumulated context about you — some told, some inferred, some stale, and in some tools none at all. The first sitting asks it what it can actually see, then dumps what it has and marks each line by source. In the shared version, everyone runs it separately and then compares lists, which is usually the most surprising ten minutes in the kit: two people's assistants have been learning divergent versions of the same business, privately, for months.
 
@@ -142,9 +160,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep the design decisions above i
 
 ## Provenance
 
-Built for a real client — a small Brooklyn tea company — and generalised afterwards. The original was pre-filled from months of consulting context, which made it stronger than this version: correcting is easier than composing, and produces better material.
+Built for a real client — a small Brooklyn tea company — and generalised
+afterwards. The original was pre-filled from months of consulting context,
+which made it stronger than a cold start. Sitting **00.5** and the redesigned
+voice path close that gap for new users.
 
-That gap is worth naming honestly. If you're using this cold, expect the voice file to be the weakest output, and consider doing that sitting with someone else in the room.
+See [`examples/fictional-tea-company/`](examples/fictional-tea-company/README.md)
+for a clearly labeled **fictional** complete set (not real customer data).
 
 ---
 

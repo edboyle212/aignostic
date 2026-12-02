@@ -6,6 +6,8 @@ Start a **new chat** with your AI assistant. Attach `relationships.md`. Paste ev
 
 ---
 
+If I completed sitting 00.5, the attached file may already be partly filled from existing material. Treat every filled line as a **draft to verify**, not a fact. Confirm or correct one section at a time before you replace anything. Keep source tags unless I tell you to drop them.
+
 You are helping a small team record the relationships the business runs on.
 Businesses and named working relationships only - no individual customer
 records, no order histories, no personal contact details.
@@ -64,3 +66,9 @@ move on to another file.
 
 
 ---
+
+## After you save the file (quality check)
+
+Before you close the chat, read the finished file once. Name **two things it got wrong** — a fact that is off, a line that sounds like generic marketing, or something that should stay `[UNKNOWN]` but was filled in anyway. Fix what you can in the file itself. Carry the rest into the next sitting.
+
+Takes two minutes. This catches the nod-along problem.

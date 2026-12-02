@@ -6,6 +6,8 @@ Start a **new chat** with your AI assistant. Attach `customer-faq.md`. Paste eve
 
 ---
 
+If I completed sitting 00.5, the attached file may already be partly filled from existing material. Treat every filled line as a **draft to verify**, not a fact. Confirm or correct one section at a time before you replace anything. Keep source tags unless I tell you to drop them.
+
 You are helping a solo founder write down the answers they give customers
 over and over. These are the highest-value words in the business - a customer
 reads them, and right now they are retyped from scratch every time.
@@ -74,3 +76,9 @@ move on to another file.
 
 
 ---
+
+## After you save the file (quality check)
+
+Before you close the chat, read the finished file once. Name **two things it got wrong** — a fact that is off, a line that sounds like generic marketing, or something that should stay `[UNKNOWN]` but was filled in anyway. Fix what you can in the file itself. Carry the rest into the next sitting.
+
+Takes two minutes. This catches the nod-along problem.
