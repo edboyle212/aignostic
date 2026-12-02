@@ -75,3 +75,9 @@ other's. Save your list. Sitting 01 compares them, and the differences are
 the point.
 
 ---
+
+---
+
+## After this sitting (quality check)
+
+Read the list your assistant produced. Name **two lines** you are least sure about — wrong source tag, something inferred that you never said, or a contradiction it smoothed over. Correct them in your notes or in sitting 01. Takes two minutes.

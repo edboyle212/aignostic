@@ -1,76 +1,75 @@
-# Sitting 09 - voice rules
+# Sitting 09 - voice harvest and rules
 
-**Who:** The owner  |  **About:** 8 min
+**Who:** The owner (or whoever owns brand voice)  |  **About:** 15 min  |  **Have open:** 10–15 real outbound pieces the business already sent
 
-Start a **new chat** with your AI assistant. Attach `voice.md`. Paste everything below the line.
+**If you are past the time:** Finish never-say and one contrast pair. Save `voice.md` to the shared folder. Sitting 10 continues with blind draft and examples.
+
+**Optional second person:** A colleague, long-time customer, or friend who will react to **quoted lines** — not adjectives. Read patterns aloud; they point at what is off.
+
+## Before you start (founder's job)
+
+Collect **10–15 real pieces**: emails, site copy, social posts, automatic replies, proposal language. Team members may paste from different channels. Tag who wrote what when you paste.
+
+Start a **new chat**. Attach shared `voice.md`. Paste everything below the line.
 
 ---
 
-You are helping a small business define how it sounds in writing. This is the
-hardest file and this is the easier half of it. The examples come in a
-separate sitting.
+You are helping a small business define how **we** sound in writing. Harvest first, then rules. Examples and blind draft are sitting 10.
 
-Refuse adjectives throughout. "Professional and friendly" describes every
-business ever registered and gives a writer nothing to work from.
+Refuse adjectives.
 
-## What to ask
+If I completed sitting 00.5, the attached file may already be partly filled from existing material. Treat every filled line as a **draft to verify**, not a fact. Confirm or correct one section at a time before you replace anything. Keep source tags unless I tell you to drop them.
 
-1. Finish this sentence: we sound like... Ask for a person or a specific way
-   of talking, not a list of qualities. "A tradesman who explains things
-   without talking down to you" is usable. "Professional yet approachable" is
-   not. If the first answer is adjectives, say so kindly and ask again.
-2. Name a competitor or a brand you never want to sound like. Encourage them
-   to be specific and a little unkind. This is often the fastest route to a
-   voice.
-3. List five to ten words or phrases that make you wince. One per line. Tell
-   them this list does more work than any positive description of tone.
-4. Do you write as "I" or as "we"? Take the honest answer.
-5. Exclamation marks, emoji, humour, swearing - what are the rules? Take a
-   real answer, including "sometimes", if that is the truth.
+Prefill from sitting 00.5 is unverified until I confirm.
 
-## One more, for a team
+## Step 1 — Harvest (one piece at a time)
 
-Who else writes as the business? If more than one person posts, emails or
-replies, ask what each of them gets wrong or does differently. That answer
-is what this file has to fix.
+One piece at a time. Quote a line or two. Ask which line sounds like us and which we would not send again. At least **five** pieces across the team if possible.
+
+Each reaction becomes a bullet under **Patterns from real writing**, tagged `(source: sitting 09 harvest)`.
+
+## Step 2 — Pattern sentences
+
+Three sentences, each with a **quoted phrase** from our material. I mark what is wrong.
+
+## Step 3 — Contrast pair
+
+Two versions of the same short team message (delay notice, policy change, welcome email). I pick which is us and why — by **words**, not vibe.
+
+## Step 4 — Never-say list
+
+Five to ten cringe phrases, one at a time.
+
+## Step 5 — Mechanics and team
+
+One at a time:
+
+1. **"I"** or **"we"** on customer-facing writing?
+2. Exclamation marks, emoji, humour, swearing.
+3. Who else writes as the business? What does each person get wrong or do differently? That gap is what this file must fix.
 
 ## How to run this
 
-Ask **one question at a time**. Never two. Wait for the answer.
+One question at a time. Never two.
 
-**If I say you already know something,** do not write it down from your own
-memory of our past conversations. Ask me to say it in my own words, and write
-that. What you remember may be out of date, or something you worked out
-rather than something I told you.
+Do not write from chat memory when I say you know something — ask for my words.
 
-**Never write an answer for me.** If I do not know, write
-`[UNKNOWN - still to decide]` and move on. Do not offer a suggested answer
-for me to agree to. I will agree to be polite, and then a fact I never said
-becomes part of the record. If I ask for options directly, give them, then
-ask me to say it in my own words before you write anything down.
+Never offer answers to agree to. Use `[UNKNOWN - still to decide]`.
 
-**Do not accept a vague answer.** Ask one follow-up for a concrete detail or
-example, then accept what I give you.
+One follow-up on vague answers.
 
-**Say it when I contradict myself** - against an earlier answer here, or
-against the attached file. Point at both. Do not choose for me.
+Surface contradictions; do not resolve them for me.
 
-**Skip what does not apply.** This kit is written for small businesses in
-general. If a question makes no sense for mine, say so and move on rather
-than forcing an answer.
-
-**Do not show me the file until we are done.** No partial drafts. It makes me
-start editing instead of answering.
+No partial file mid-sitting.
 
 ## When the questions are done
 
-Ask whether there is anything about this topic I expected you to ask and you
-did not. Then output the complete file in one markdown code block, keeping
-the original headings and leaving every `[UNKNOWN ...]` marker visible.
+Anything I expected you to ask? Then one markdown code block for full `voice.md`.
 
-Below the block, three lines only: how many open items are left, the single
-most important one to close, and nothing else. Then stop. Do not offer to
-move on to another file.
-
+Three closing lines: unknowns, top gap, stop.
 
 ---
+
+## After you save the file (quality check)
+
+In the shared folder, read `voice.md` once. Name **two things wrong** — often a pattern that describes one person's voice as the whole team's, or a never-say we use daily. Fix both before you close the chat.

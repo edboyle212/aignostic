@@ -66,3 +66,9 @@ Do not write it as a summary or a profile. A flat list is what I want.
 Tell me which two or three items you are least confident about, and why.
 
 ---
+
+---
+
+## After this sitting (quality check)
+
+Read the list your assistant produced. Name **two lines** you are least sure about — wrong source tag, something inferred that you never said, or a contradiction it smoothed over. Correct them in your notes or in sitting 01. Takes two minutes.

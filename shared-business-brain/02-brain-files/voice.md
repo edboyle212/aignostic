@@ -9,6 +9,10 @@ last_reviewed: [FILL]
 
 The examples at the bottom matter more than the rules at the top.
 
+## Patterns from real writing
+
+[FILL - quoted lines from harvest, each tagged with source — added in sitting 09]
+
 ## Who we sound like
 
 - We sound like: [FILL - a person or a way of talking, not adjectives]
@@ -22,6 +26,10 @@ The examples at the bottom matter more than the rules at the top.
 ## Banned words
 
 [FILL - five to ten words or phrases, one per line]
+
+## Blind draft learnings
+
+[FILL - blind draft corrections — sitting 10]
 
 ## Writing that worked
 

@@ -22,8 +22,11 @@ every chat starts with the same ten minutes of re-explaining.
 This kit fixes that with eight short files it reads before it answers. No
 software, nothing to maintain.
 
-About ninety minutes, spread over a week or two. Read this page, then open
-`01-interviews`.
+About two hours spread over a week or two (add sitting 00.5 if you have a
+website or deck to attach). Read this page, then open `01-interviews`.
+
+Correcting a draft is easier than composing from a blank file. If you have
+**any** existing material, do sitting **00.5** right after 00.
 
 ## The second reason to do it
 
@@ -42,7 +45,7 @@ same day. That is worth more than the time this saves you in chats, and
 
 | Folder | What it is | When |
 | --- | --- | --- |
-| `01-interviews` | Ten short prompts you paste into your AI | Now — this is the work |
+| `01-interviews` | Eleven short prompts you paste into your AI | Now — this is the work |
 | `02-brain-files` | The eight files, blank | Attached to the interviews |
 | `03-load-the-brain` | How to put the files in front of any assistant | After the interviews |
 | `04-checks` | Five checks for the jobs that come up often | After the interviews |
@@ -58,34 +61,53 @@ corners — batching questions, accepting vague answers, eventually writing
 answers for you to nod at. Ten minutes at a time keeps it sharp, and lets you
 stop without losing your place.
 
+## Time budgets
+
+Each sitting has an **About** time in its header. Treat that as a ceiling, not
+a target. If you are past it, save the part-finished file, close the chat, and
+continue in a **new** chat with the same prompt — do not roll one sitting into
+a long thread.
+
+After every sitting, do the **quality check** at the bottom of the prompt
+file: name two things the file got wrong before you move on. Two minutes. It
+stops you nodding at fluent wrong answers.
+
 ## The sittings
 
 | # | About | Time | Have open |
 | --- | --- | --- | --- |
 | 00 | What your AI already knows about you | 10 min | — |
-| 01 | The business itself | 12 min | — |
+| 00.5 | Prefill the eight files from what you already have | 25 min | Website, deck, brochure |
+| 01 | The business itself | 12 min | Prefilled `business.md` if you did 00.5 |
 | 02 | What you sell | 15 min | Prices, website or booking system |
 | 03 | How you work, and what only you know | 12 min | — |
 | 04 | Customer questions | 15 min | Inbox or messages |
 | 05 | Pricing and offers | 12 min | — |
 | 06 | Clients and suppliers | 10 min | — |
 | 07 | Decisions already made | 10 min | — |
-| 08 | How you sound — the rules | 8 min | — |
-| 09 | How you sound — the examples | 12 min | Your published writing |
+| 08 | How you sound — harvest, contrast, rules | 15 min | 10–15 real emails or posts |
+| 09 | How you sound — blind draft and examples | 15 min | Inbox or published writing |
 
 One a day for a fortnight is a perfectly good pace.
 
 ## Order
 
-**00 first, 01 second.** Sitting 00 shows you what your assistant already
-holds — and takes thirty seconds if it turns out to hold nothing.
+**00, then 00.5 if you have material, then 01.** Sitting 00 shows you what
+your assistant already holds — and takes thirty seconds if it turns out to
+hold nothing. Sitting 00.5 is optional but strong: attach what you already
+wrote and correct drafts instead of starting cold. See
+[`examples/fictional-tea-company/README.md`](../examples/fictional-tea-company/README.md)
+for a finished **fictional** set to compare against.
+
 Sitting 01 establishes what the business is, and ends by telling you which
 later sittings need adapting for your kind of work — a service business
 reframes sitting 02 around rates and availability rather than stock. Note
 what it says before carrying on.
 
-**08 before 09.** They build the same file in two passes. For sitting 09,
-attach the file produced by 08, not the blank one.
+**08 before 09.** They build the same `voice.md` in two passes — harvest and
+rules, then blind draft and examples. Gather 10–15 real pieces **before** 08.
+You can have a second person in the room for quoted-line reactions; optional.
+For sitting 09, attach the file produced by 08, not the blank one.
 
 The rest can happen in any order.
 

@@ -31,7 +31,11 @@ nobody finds out until a customer notices.
 This kit fixes both halves with eight shared files that everyone's assistant
 reads before it answers.
 
-About two hours in total, split between you, spread over a week or two.
+About two and a half hours in total, split between you, spread over a week or
+two (add sitting 00.5 when you have shared material to attach).
+
+If you already have a website, deck, or brochure, sitting **00.5** turns those
+into drafts you correct in later sittings — faster than blank-slate interviews.
 
 ## One brain, however you hold it
 
@@ -60,7 +64,7 @@ audience.
 
 | Folder | What it is | When |
 | --- | --- | --- |
-| `01-interviews` | Eleven short prompts you paste into your AI | Now — this is the work |
+| `01-interviews` | Twelve short prompts you paste into your AI | Now — this is the work |
 | `02-brain-files` | The eight files, blank | Attached to the interviews |
 | `03-load-the-brain` | How each person puts the files in front of their AI | After the interviews |
 | `04-checks` | Five checks for the jobs that come up often | After the interviews |
@@ -76,11 +80,21 @@ Short chats are the point. In a long conversation these tools start cutting
 corners — batching questions, accepting vague answers, eventually writing
 answers for you to nod at.
 
+## Time budgets
+
+Each sitting header includes an **About** time. Past that, save the file,
+close the chat, resume in a **new** chat with the same prompt and the
+part-finished file.
+
+Every prompt file ends with a **quality check**: name two things wrong before
+you move on.
+
 ## The sittings
 
 | # | About | Who | Time | Have open |
 | --- | --- | --- | --- | --- |
 | 00 | What your AI already knows | Each of you, separately | 10 min | — |
+| 00.5 | Prefill eight files from existing material | Whoever has the files | 30 min | Website, deck, shared drive |
 | 01 | Comparing what you each know | Everyone together | 10 min | Your lists from 00 |
 | 02 | The business itself | The owner | 12 min | — |
 | 03 | What you sell | Whoever knows the details | 15 min | Prices or booking system |
@@ -89,14 +103,20 @@ answers for you to nod at.
 | 06 | Pricing and offers | The owner | 12 min | — |
 | 07 | Clients and suppliers | The owner | 10 min | — |
 | 08 | Decisions already made | Everyone | 10 min | — |
-| 09 | How you sound — the rules | The owner | 8 min | — |
-| 10 | How you sound — the examples | The owner | 12 min | Your published writing |
+| 09 | How you sound — harvest, contrast, rules | The owner | 15 min | 10–15 real outbound pieces |
+| 10 | How you sound — blind draft and examples | The owner | 15 min | Shared inbox or brand folder |
 
 Split it between people. Nobody has to do all of it.
 
-## Start with 00 and 01
+## Start with 00, 00.5, and 01
 
-These two are the reason this version exists, and skipping them is a mistake.
+These three are the reason this version exists, and skipping them is a mistake.
+
+**00.5** is optional if you truly have no shared material. When you do, run it
+before heavy verification sittings — each line gets a source tag and gaps stay
+`[UNKNOWN]`. Compare against the fictional example at
+[`examples/fictional-tea-company/README.md`](../examples/fictional-tea-company/README.md)
+(not real data).
 
 Each of you asks your own assistant what it already knows about the business.
 Then you put the lists side by side. What comes out is a picture nobody in
@@ -112,11 +132,12 @@ answer too.
 
 ## Order
 
-**00, then 01, then 02.** Sitting 02 ends by telling you which later sittings
+**00, then 00.5 when you have material, then 01, then 02.** Sitting 02 ends by telling you which later sittings
 need adapting for your kind of business. Note it before starting 03.
 
-**09 before 10.** They build the same file in two passes. For sitting 10,
-attach the file produced by 09.
+**09 before 10.** They build the same `voice.md` in two passes. Harvest
+10–15 real pieces before 09; optional second person can react to quoted lines.
+For sitting 10, attach the file produced by 09.
 
 The rest can happen in any order, on any day.
 
